@@ -1,0 +1,14 @@
+{
+  "auto_select_server": true,
+  "split_tunneling": true,
+  "anti_cheat_bypass": "windivert_l3",
+  "artificial_ping": 0,
+  "stealth_mode": true,
+  "log_masking": true,
+  "auto_update": true,
+  "minimize_on_start": true,
+  "theme": "dark_emerald",
+  "enable_telemetry": false,
+  "startup_delay": 5,
+  "jitter_smoothing": true
+}

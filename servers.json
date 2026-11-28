@@ -1,0 +1,22 @@
+[
+  {
+    "Name": "US East",
+    "IP": "104.238.12.5",
+    "Latency": 12
+  },
+  {
+    "Name": "Germany",
+    "IP": "144.126.220.10",
+    "Latency": 38
+  },
+  {
+    "Name": "Singapore",
+    "IP": "139.144.100.22",
+    "Latency": 62
+  },
+  {
+    "Name": "Brazil",
+    "IP": "177.54.144.9",
+    "Latency": 110
+  }
+]

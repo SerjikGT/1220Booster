@@ -1,0 +1,64 @@
+[
+  {
+    "Name": "Call of Duty: MWII",
+    "Executable": "cod.exe",
+    "Ports": [
+      3074,
+      27000,
+      27036
+    ],
+    "Protocol": "UDP",
+    "ServerIPs": [
+      "157.241.0.0/16"
+    ]
+  },
+  {
+    "Name": "Fortnite",
+    "Executable": "FortniteClient-Win64-Shipping.exe",
+    "Ports": [
+      5555,
+      7777
+    ],
+    "Protocol": "UDP",
+    "ServerIPs": [
+      "52.15.0.0/16"
+    ]
+  },
+  {
+    "Name": "Valorant",
+    "Executable": "VALORANT-Win64-Shipping.exe",
+    "Ports": [
+      80,
+      443,
+      5000
+    ],
+    "Protocol": "TCP",
+    "ServerIPs": [
+      "184.104.0.0/14"
+    ]
+  },
+  {
+    "Name": "CS2",
+    "Executable": "cs2.exe",
+    "Ports": [
+      27000,
+      27036
+    ],
+    "Protocol": "UDP",
+    "ServerIPs": [
+      "155.133.0.0/16"
+    ]
+  },
+  {
+    "Name": "ROB RUN",
+    "Executable": "rob_run.exe",
+    "Ports": [
+      8080,
+      8443
+    ],
+    "Protocol": "TCP",
+    "ServerIPs": [
+      "185.22.0.0/16"
+    ]
+  }
+]
